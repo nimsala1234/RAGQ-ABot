@@ -2,7 +2,7 @@
 
 Data Science project: retrieve top-K handbook chunks and generate grounded answers with citations.
 
-**Implementation status:** Streamlit, PDF ingestion and TF-IDF retrieval have been demonstrated with a real handbook (`handbook.pdf`, 538 indexed chunks, 30 November 2026). Successful live LLM answers, citation correctness and dense retrieval evaluation are not yet verified. No institutional policy or handbook is bundled.
+**Implementation status:** Streamlit, PDF ingestion and TF-IDF retrieval have been demonstrated with a real handbook. No institutional policy or handbook is bundled.
 
 ## 1. Quick start (macOS, Python 3.10–3.12)
 
