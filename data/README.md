@@ -1,1 +1,1 @@
-Place your university handbook here as `handbook.pdf` or upload it in the Streamlit UI. PDF files are ignored by Git to avoid accidentally publishing copyrighted or private material. Only publish a handbook if you have permission.
+..

@@ -113,27 +113,7 @@ python evaluate.py --pdf data/handbook.pdf --backend tfidf --threshold 0.05 --ge
 python evaluate.py --pdf data/handbook.pdf --backend dense --threshold 0.25 --generate --output evaluation/results_dense_llm.csv
 ```
 
-Review claim support and correctness manually; test at least five out-of-scope questions in the app and record abstention. See `evaluation/README.md` for the full protocol. Report measured results only. Record threshold, K, model and backend for reproducibility.
 
-## 7. GitHub and VLE submission
-
-Create a GitHub repository named `university-rag-chatbot`, preferably private unless the course requires public access. From the project directory:
-
-```bash
-git init
-git status
-git add .
-git diff --cached --stat
-git commit -m "Implement university handbook RAG chatbot"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/university-rag-chatbot.git
-git push -u origin main
-```
-
-Replace the example URL with your repository URL. If a remote already exists, use `git remote -v` and update it only if necessary. GitHub's browser upload is another option. Ensure `.gitignore` is included. The handbook PDF, virtual environment and generated evaluation CSVs are ignored by default; do not publish private or copyrighted material without permission. Inspect any manually created ZIP as `.gitignore` does not exclude files from ZIP archives automatically.
-
-Before VLE submission, add the GitHub URL to the Word report, confirm the handbook title/edition/page count, complete real-handbook evaluation and add a screenshot of a successful generated answer with verified citations. Submit the report and source code ZIP according to the lecturer's instructions. Share the handbook or evaluation data only through approved channels if permitted.
-
-## 8. Limitations
+## 7. Limitations
 
 Text-based PDFs only; OCR scanned pages first. Physical PDF page numbers may differ from printed labels. Page-local chunks may split cross-page policies, dense models may truncate long sequences, and PDF table extraction can lose structure. Similarity and valid citation IDs do not guarantee answer correctness. The app indexes a supplied handbook and caches the index; no permanent vector database or cloud deployment is required. Local generation requires a running Ollama service and adequate hardware. Real-handbook generation, citation accuracy, latency and dense-vs-sparse comparison remain to be verified.
